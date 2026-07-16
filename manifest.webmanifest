@@ -1,0 +1,14 @@
+{
+  "name": "방울 — 소변·수분 기록",
+  "short_name": "방울",
+  "description": "매일의 소변, 물, 커피 섭취를 기록하고 추세를 봅니다.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fcfcfb",
+  "theme_color": "#fcfcfb",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
